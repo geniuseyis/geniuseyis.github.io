@@ -4,7 +4,7 @@ const BASE = import.meta.env.BASE_URL
 
 const ITEMS = [
   { id: 'ringify', label: 'Ringify', x: 14, len: 36, lenSm: 38, start: -0.05 },
-  { id: 'plumbline', label: 'Plumbline', x: 32.5, len: 62, lenSm: 72, start: -0.04 },
+  { id: 'citystacker', label: 'CityStacker', x: 32.5, len: 62, lenSm: 72, start: -0.04 },
   { id: 'finansim', label: 'Finansım', x: 51, len: 27, lenSm: 26, start: -0.06 },
   { id: 'afet', label: 'Afet Yardım', x: 69.5, len: 49, lenSm: 56, start: -0.035 },
   { id: 'sysfly', label: 'sysfly', x: 88, len: 31, lenSm: 30, start: -0.02 },

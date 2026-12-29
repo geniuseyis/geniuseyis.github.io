@@ -12,14 +12,14 @@ export const profile = {
 export const stats = [
   { value: '136', label: 'birim testi', source: 'Ringify' },
   { value: '113', label: 'birim testi', source: 'Finansım' },
-  { value: '120 Hz', label: 'sabit adımlı fizik', source: 'Plumbline' },
-  { value: 'AES-256', label: 'şifreli yerel veri', source: 'Plumbline · Finansım' },
+  { value: '120 Hz', label: 'sabit adımlı fizik', source: 'CityStacker' },
+  { value: 'AES-256', label: 'şifreli yerel veri', source: 'CityStacker · Finansım' },
 ]
 
 export const principles = [
   {
     title: 'Veri cihazda kalır',
-    text: 'Ringify sesi baştan sona iPhone’da işler, hesap ya da izleme istemez. Plumbline ve Finansım kayıtları AES-256 ile şifreler, anahtar Keychain ya da Keystore’da durur.',
+    text: 'Ringify sesi baştan sona iPhone’da işler, hesap ya da izleme istemez. CityStacker ve Finansım kayıtları AES-256 ile şifreler, anahtar Keychain ya da Keystore’da durur.',
   },
   {
     title: 'Platformun diliyle konuşur',
@@ -27,7 +27,7 @@ export const principles = [
   },
   {
     title: 'Çalıştığı testle görünür',
-    text: 'Ürün kuralları arayüzden ayrı katmanda durur ve birim testleriyle korunur. Plumbline’da aynı seed ve aynı bırakma anları hep aynı skoru verir, kayıtlar baştan oynatılıp doğrulanır.',
+    text: 'Ürün kuralları arayüzden ayrı katmanda durur ve birim testleriyle korunur. CityStacker’da aynı seed ve aynı bırakma anları hep aynı skoru verir, kayıtlar baştan oynatılıp doğrulanır.',
   },
 ]
 
@@ -51,12 +51,12 @@ export const projects = [
     repo: 'https://github.com/geniuseyis/ringify',
   },
   {
-    id: 'plumbline',
-    name: 'Plumbline',
+    id: 'citystacker',
+    name: 'CityStacker',
     kind: 'iOS ve Android · fizik oyunu',
-    icon: 'plumbline.png',
-    poster: 'plumbline',
-    posterAlt: 'Plumbline’ın vinçten sarkan katları ve şehir silüetindeki kuleyi gösteren üç telefon',
+    icon: 'citystacker.png',
+    poster: 'citystacker',
+    posterAlt: 'CityStacker’ın vinçten sarkan katları ve şehir silüetindeki kuleyi gösteren üç telefon',
     summary: 'Vinçte sallanan katı doğru anda bırakıp kuleni yükselttiğin, gerçek fizikle çalışan bir kule oyunu.',
     detail: 'Fizik motoru React’ten ve çizimden bağımsız, saf TypeScript. Oyun deterministik olduğu için bir kayıt başka cihazda baştan oynatılıp doğrulanabiliyor; Hayalet modu da aynı mekanizmayla rekorunu yanında yeniden oynatıyor.',
     metrics: [
@@ -132,7 +132,7 @@ export const toolkit = [
       { name: 'Swift', usedIn: 'Ringify' },
       { name: 'Dart', usedIn: 'Finansım, sysfly' },
       { name: 'JavaScript', usedIn: 'Bu portfolyo sitesi, React' },
-      { name: 'TypeScript', usedIn: 'Plumbline, Afet Yardım' },
+      { name: 'TypeScript', usedIn: 'CityStacker, Afet Yardım' },
       { name: 'Java', usedIn: 'Spring Boot REST API' },
       { name: 'Python', usedIn: 'Discord botları, BTK Akademi sertifikası' },
       { name: 'C#', usedIn: 'BTK Akademi sertifikası' },
@@ -145,10 +145,10 @@ export const toolkit = [
     items: [
       { name: 'SwiftUI', usedIn: 'Ringify' },
       { name: 'Flutter', usedIn: 'Finansım, sysfly' },
-      { name: 'React Native', usedIn: 'Plumbline, Afet Yardım' },
-      { name: 'Expo', usedIn: 'Plumbline, Afet Yardım' },
+      { name: 'React Native', usedIn: 'CityStacker, Afet Yardım' },
+      { name: 'Expo', usedIn: 'CityStacker, Afet Yardım' },
       { name: 'Riverpod', usedIn: 'Finansım, sysfly' },
-      { name: 'Skia', usedIn: 'Plumbline’ın çizim katmanı' },
+      { name: 'Skia', usedIn: 'CityStacker’ın çizim katmanı' },
       { name: 'AVFoundation', usedIn: 'Ringify’ın ses işleme hattı' },
       { name: 'StoreKit 2', usedIn: 'Ringify Pro' },
     ],
@@ -161,7 +161,7 @@ export const toolkit = [
       { name: 'Firestore', usedIn: 'Finansım, Afet Yardım' },
       { name: 'SwiftData', usedIn: 'Ringify' },
       { name: 'Hive', usedIn: 'Finansım’ın şifreli verisi' },
-      { name: 'MMKV', usedIn: 'Plumbline’ın şifreli kayıtları' },
+      { name: 'MMKV', usedIn: 'CityStacker’ın şifreli kayıtları' },
       { name: 'Spring Boot', usedIn: 'Çalışan takip sistemi' },
       { name: 'SQL Server', usedIn: 'BTK Akademi sertifikası' },
     ],
@@ -171,9 +171,9 @@ export const toolkit = [
     items: [
       { name: 'XCTest', usedIn: 'Ringify' },
       { name: 'flutter_test', usedIn: 'Finansım, sysfly' },
-      { name: 'Vitest', usedIn: 'Plumbline, Ringify önizlemesi' },
+      { name: 'Vitest', usedIn: 'CityStacker, Ringify önizlemesi' },
       { name: 'GitHub Actions', usedIn: 'Ringify, Finansım' },
-      { name: 'EAS Build', usedIn: 'Plumbline' },
+      { name: 'EAS Build', usedIn: 'CityStacker' },
       { name: 'XcodeGen', usedIn: 'Ringify' },
       { name: 'Git', usedIn: 'Tüm projeler' },
     ],
